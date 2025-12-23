@@ -1,29 +1,86 @@
-# Flappy Pokemon with AI
+# 🐾 Flappy Pokemon AI
 
-Using AI to create a flappy pokemon app where pokemons plays learning by they own
+An **intelligent Flappy Pokemon game** where Pokémon learn to play Flappy-style gameplay using AI.  
+Watch a crowd of Pokémon start clueless and evolve their behavior over time—no player input needed!
 
-![Flappy Pokemon AI screenshot](https://i.imgur.com/5Br0XwK.png)
+👉 Live Demo: https://flappy-pokemon.onrender.com/
 
-## Instalation
+---
 
-Just need to clone the repo and make an
+## 🚀 What Is This?
 
+Flappy Pokemon AI is a **creative blend of game mechanics and artificial intelligence**.  
+Inspired by classic AI-learning games like _Flappy Bird AI_, this project shows how simple evolutionary behaviors emerge as virtual agents (Pokémon) improve through repeated attempts. :contentReference[oaicite:0]{index=0}
+
+Players don’t control anything — the Pokémon _learn by trying_, crashing, improving, and adapting over time.
+
+---
+
+## 🎮 Features
+
+✔ AI-driven learning behavior  
+✔ 500 Pokémon simultaneously learning  
+✔ Adjustable AI speed via UI slider  
+✔ Lightweight, visual, and fun to watch  
+✔ Built with modern web stack
+
+---
+
+## 🛠 Built With
+
+- **React & TypeScript** – Frontend powered by modern UI
+- **HTML/CSS** – Interactive game display
+- **AI logic in TypeScript** – Evolution and learning behavior
+- **Node / NPM** – Package management & dev tooling
+
+---
+
+## ⚡ How It Works
+
+When you run the project:
+
+1. A flock of Pokémon appears
+2. Each Pokémon tries to survive the Flappy-style obstacles
+3. AI logic adjusts behavior over time to avoid crashes
+4. A visible learning curve emerges right in the browser
+
+The slider at the bottom lets you **speed up or slow down** the training loop so you can watch evolution happen faster or slower.
+
+---
+
+## 📦 Getting Started
+
+### Clone the repo
+
+```bash
+git clone https://github.com/rennyjr98/flappy-pokemon-ai.git
 ```
+
+### Install dependencies
+
+```bash
 npm install
 ```
 
-Then run
+### Start the development server
 
-```
+```bash
 npm start
 ```
 
-You'll have a react server running on port 3000 with everything ready and setup
+Open your browser at http://localhost:3000 to see Pokémon evolve in real time
 
-## How it works?
+## 🎯 Project Structure
 
-You need to do nothing, that's the point, 500 pokemons will appear on the screen and they will crash to the walls until they learn how to avoid them. You can increase or decrease the time it takes for the AI learn using the little slider at the bottom, that will increase the speed on the game.
-
-### Take a look
-
-[Flappy Pokemon AI game](https://flappy-pokemon.onrender.com/)
+```
+flappy-pokemon-ai/
+├── public/                  # Static assets
+├── src/                     # Frontend source code
+│   ├── ai/                  # AI / evolution logic
+│   ├── components/          # React UI components
+│   ├── styles/              # CSS
+│   └── App.tsx              # Main UI entry
+├── package.json             # NPM dependencies
+├── tsconfig.json            # TypeScript config
+└── README.md                # This file
+```
